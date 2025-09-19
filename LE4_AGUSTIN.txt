@@ -1,0 +1,45 @@
+#include <stdio.h>
+
+int main() {
+
+    char fullname[50], section[20];
+    float grade1, grade2, grade3, grade4, average;
+
+    printf("Enter your complete name: ");
+    fgets(fullname, sizeof(fullname), stdin);
+
+    printf("Enter your section: ");
+    fgets(section, sizeof(section), stdin);
+
+    
+    printf("Enter First Quarter Grade: ");
+    scanf("%f", &grade1);
+    printf("Enter Second Quarter Grade: ");
+    scanf("%f", &grade2);
+    printf("Enter Third Quarter Grade: ");
+    scanf("%f", &grade3);
+    printf("Enter Fourth Quarter Grade: ");
+    scanf("%f", &grade4);
+
+    average = (grade1 + grade2 + grade3 + grade4) / 4.0;
+  
+    printf("Student: %s", fullname);
+    printf("Section: %s", section);
+    printf("General Average: %.2f\n", average);
+
+    if (average >= 90 && average <= 100)
+        printf("Remarks: Outstanding\n");
+    else if (average >= 85 && average <= 89)
+        printf("Remarks: Very Satisfactory\n");
+    else if (average >= 80 && average <= 84)
+        printf("Remarks: Satisfactory\n");
+    else if (average >= 75 && average <= 79)
+        printf("Remarks: Fair\n");
+    else
+        printf("Remarks: Failed\n");
+
+  
+
+    return 0;
+}
+
